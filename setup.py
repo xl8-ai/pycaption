@@ -9,7 +9,7 @@ README_PATH = os.path.join(
 
 dependencies = [
     'beautifulsoup4>=4.12.1',
-    'lxml>=4.9.1',
+    'lxml>=4.9.1,<6.2',  # lxml 6.2 drops namespace prefixes in DFXP output
     'cssutils>=2.0.0',
 ]
 
